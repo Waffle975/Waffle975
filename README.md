@@ -1,16 +1,19 @@
-## Hi there 👋
+# Howdy, I'm Waffle975 📝
 
-<!--
-**Waffle975/Waffle975** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer who is into space
 
-Here are some ideas to get you started:
+> Hello world! Automating my home lab. Mostly Kotlin & Android. Never far from drums. Speaks Vietnamese & Hindi. 🎨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Conversational Japanese
+- Go
+- TypeScript
+- Zig
+- TypeScript, React & Node.js
+- Rust & Linux
+- Python & PyTorch
+- ⚡ Loves birdwatching
+- 🌱 Learning Hebrew and Portuguese
+- 🧪 Exploring developer tooling
+- 📚 Learning Rust and Perl
+- web performance
+- distributed systems
